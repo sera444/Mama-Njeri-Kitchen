@@ -1,0 +1,1 @@
+The page uses responsive Unsplash image URLs so the demo works immediately in XAMPP with internet access. The generated visual concept is included in the project workspace as a design reference during implementation.

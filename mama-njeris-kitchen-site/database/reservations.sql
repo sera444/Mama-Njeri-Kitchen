@@ -1,0 +1,13 @@
+CREATE DATABASE IF NOT EXISTS mamanjeri_kitchen CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE mamanjeri_kitchen;
+CREATE TABLE IF NOT EXISTS reservations (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(120) NOT NULL,
+  email VARCHAR(160) NOT NULL,
+  phone VARCHAR(40) NOT NULL,
+  reservation_date DATE NOT NULL,
+  guests VARCHAR(30) NOT NULL,
+  meal VARCHAR(80) NULL,
+  special_requests TEXT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
